@@ -10,5 +10,8 @@
 
 
 
-# MacArony :) <3
+# Hellonto and Cjiu :) <3
 
+What is this?
+
+This is a software to download Youtube videos + Playlists in up to 8K Resolution!!!
